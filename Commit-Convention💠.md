@@ -1,13 +1,13 @@
 <h1>커밋 컨벤션</h1>
 
-<h2>🧩규칙</h2>
+<h2>규칙💠</h2>
 1. Pull Request는 다같이 모였을 때 합니다! <br>
 2. 명령문으로 이해하기 쉽게 작성 합니다! <br>
 3. 키워드 순서대로 내용도 순서대로 일치하게 작성 합니다 ! <br>
 <br>
 예시) : Feat, Docs : MyScedulePage div 4개 추가(feat 내용), React Calender 라이브러리 설치(docs 내용)
 
-<h2>🧩주제별 키워드</h2>
+<h2>주제별 키워드💠</h2>
 <ul>
 <li>Feat : 기능 추가, 삭제, 변경</li>
 <li>Fix : 버그, 오류 수정</li>
@@ -26,7 +26,7 @@
 <li>Assets: 사진 파일 추가 한 경우</li>
 </ul>
 
-<h2>🧩필수가 아닌 Optional</h2>
+<h2>필수가 아닌 Optional💠</h2>
 <ul>
 <li>Fixes : 이슈 수정중 (아직 해결되지 않은 경우)  </li>
 <li>Resolves : 이슈 해결했을 때 사용  </li>
