@@ -22,3 +22,9 @@
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%F0%9F%8C%90">추가 기능 구현 🌐</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">리팩토링 🌐</a></li>
 </ul>
+
+<h2>Error 해결 , 개선 전 후 🧰</h2>
+<ul>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">Error 해결 🧰</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">개선 전 후 🧰</a></li>
+</ul>
