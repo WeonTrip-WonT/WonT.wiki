@@ -27,7 +27,23 @@
 <ul>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/Error-%ED%95%B4%EA%B2%B0-%F0%9F%A7%B0">Error 해결 🧰</a></li>
 <ul>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%A0%84%EC%84%A0%EC%9A%A9-%F0%9F%9B%A0%EF%B8%8F">전선용 🛠️</a></li>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%9E%A5%ED%98%84%EC%A3%BC-%F0%9F%9B%A0%EF%B8%8F">장현주 🛠️</a></li>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%A0%95%EC%86%8C%EC%9D%B4-%F0%9F%9B%A0%EF%B8%8F">정소이 🛠️</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%A0%84%EC%84%A0%EC%9A%A9-%F0%9F%9B%A0%EF%B8%8F">전선용 🛠️</a>
+<ul>
+<li><a href="">Error 1</a></li>
+<li><a href="">Error 2</a></li>
+<li><a href="">Error 3</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%9E%A5%ED%98%84%EC%A3%BC-%F0%9F%9B%A0%EF%B8%8F">장현주 🛠️</a>
+<ul>
+<li><a href="">Error 1</a></li>
+<li><a href="">Error 2</a></li>
+<li><a href="">Error 3</a></li>
+</ul></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%A0%95%EC%86%8C%EC%9D%B4-%F0%9F%9B%A0%EF%B8%8F">정소이 🛠️</a>
+<ul>
+<li><a href="">Error 1</a></li>
+<li><a href="">Error 2</a></li>
+<li><a href="">Error 3</a></li>
+</ul></li>
 </ul>
