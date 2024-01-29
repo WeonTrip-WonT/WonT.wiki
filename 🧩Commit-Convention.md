@@ -25,3 +25,12 @@
 <li>Deploy: 배포</li>
 <li>Assets: 사진 파일 추가 한 경우</li>
 </ul>
+
+<h2>🧩필수가 아닌 Optional</h2>
+<ul>
+<li>Fixes : 이슈 수정중 (아직 해결되지 않은 경우)  </li>
+<li>Resolves : 이슈 해결했을 때 사용  </li>
+<li>Ref : 참고할 이슈가 있을 때 사용  </li>
+<li>Related to : 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)  </li>
+<li>ex) Fixes: #47 Related to: #32, #21  </li>
+</ul>
