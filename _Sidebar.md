@@ -1,6 +1,6 @@
 <h1>WonT</h1>
 
-<h1><a href="https://github.com/Next-WonT/WonT/wiki">✈️ 프로젝트 소개 ✈️</a></h1>
+<h1><a href="https://github.com/Next-WonT/WonT/wiki"> 프로젝트 소개 🌐</a></h1>
 
 <h2>Rule💠</h2>
 <ul>
