@@ -10,7 +10,15 @@
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%F0%9F%A7%A9Type-Convention">Type Convention 💠</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/File-Convention%F0%9F%92%A0">File Convention 💠</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%F0%9F%A7%A9%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택 💠</a>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%9D%BC%EC%A0%95-%F0%9F%97%93%EF%B8%8F">일정 🗓️</a></li>
+
 </ul>
 
-
+<h2>일정 🌐</h2>
+<ul>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%9D%BC%EC%A0%95-%F0%9F%97%93%EF%B8%8F">일정 🗓️</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%F0%9F%8C%90">1주차 기능 구현 🌐</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%F0%9F%8C%90">2주차 기능 구현 🌐</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%F0%9F%8C%90">3주차 기능 구현 🌐</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%F0%9F%8C%90">추가 기능 구현 🌐</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">리팩토링 🌐</a></li>
+</ul>
