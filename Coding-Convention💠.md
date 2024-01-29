@@ -52,7 +52,7 @@
 * 조건부 렌더링의 경우 삼항 연산자를 우선한다. <br>
 
 ```javascript
-let a = (10 > 8) ? "true" : "fale";
+let a = (10 > 8) ? "true" : "false";
 ```
 
 <br>
@@ -66,6 +66,7 @@ return 'hello'
 
 <h2>export / import💠</h2>
 * 컴포넌트 내보내기는 `export` 키워드를 함수 앞에 작성 <br>
+* export default 는 항상 맨 아래에 작성해주세요.
   ex) `export default function Greeting` <br>
 
 <h2>etc💠</h2>
