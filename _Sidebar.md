@@ -25,7 +25,7 @@
 
 <h2>Error 해결 🧰</h2>
 <ul>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">Error 해결 🧰</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/Error-%ED%95%B4%EA%B2%B0-%F0%9F%A7%B0">Error 해결 🧰</a></li>
 <ul>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">전선용 🛠️</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81-%F0%9F%8C%90">장현주 🛠️</a></li>
