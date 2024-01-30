@@ -1,4 +1,4 @@
-# File Convention💠
+# Folder Convention💠
 
 - .next: 프로젝트 build로 생성되는 폴더
 
