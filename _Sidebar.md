@@ -8,7 +8,7 @@
 <li><a href="https://github.com/Next-WonT/WonT/wiki/Commit-Convention%F0%9F%92%A0">Commit Convention 💠</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/Coding-Convention%F0%9F%92%A0">Coding Convention 💠</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/Type-Convention%F0%9F%92%A0">Type Convention 💠</a></li>
-<li><a href="https://github.com/Next-WonT/WonT/wiki/File-Convention%F0%9F%92%A0">File Convention 💠</a></li>
+<li><a href="https://github.com/Next-WonT/WonT/wiki/File-Convention%F0%9F%92%A0">Folder Convention 💠</a></li>
 <li><a href="https://github.com/Next-WonT/WonT/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D%F0%9F%92%A0">기술 스택 💠</a>
 
 </ul>
