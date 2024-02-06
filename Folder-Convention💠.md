@@ -16,6 +16,8 @@
 
 - lib : 외부 라이브러리 (supabase , TourAPI, kakaoMAP API)
 
+- layout : 개별 페이지 들의 레이아웃
+
 - store : 전역상태관리 폴더
 
 - styles : 공통으로 처리할 스타일
